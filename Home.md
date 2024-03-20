@@ -1,14 +1,23 @@
-# About SCRIMP
+SCRIMP
+======
 
-The main objective of a **structure-preserving discretization** in the port-Hamiltonian formalism ([van der Schaft and Maschke (2002)](https://doi.org/10.1016/S0393-0440(01)00083-3)) is to obtain a discrete version of the power balance satisfied by the Hamiltonian functional.
+# What is [SCRIMP](https://g-haine.github.io/scrimp/)?
 
-A recent scheme, known as the **Partitioned Finite Element Method** (PFEM) ([Cardoso-Ribeiro *et al.* (2021)](https://doi.org/10.1093/imamci/dnaa038)), achieves this goal.
+**[SCRIMP](https://g-haine.github.io/scrimp/)** (Simulation and ContRol of Interactions in Multi-Physics) is a python package of methods and classes for the structure-preserving discretization and simulation of multi-physics models, using the formalism of port-Hamiltonian systems ([van der Schaft and Maschke (2002)](https://doi.org/10.1016/S0393-0440(01)00083-3)). 
 
-**SCRIMP** (Simulation and ContRol of Interactions in Multi-Physics) aims at speeding the coding process of PFEM on a wide range of (multi-)physical systems ([Brugnoli *et al.* (2021)](https://doi.org/10.4236/jamp.2021.96088)).
+**[SCRIMP](https://g-haine.github.io/scrimp/)** aims at speeding the coding process of the **Partitioned Finite Element Method** on a wide range of (multi-)physical systems ([Brugnoli *et al.* (2021)](https://doi.org/10.4236/jamp.2021.96088)), and scrimp and save time!
 
-## The Partitioned Finite Element Method
+The main objective of a **structure-preserving discretization** in the port-Hamiltonian formalism is to obtain a discrete version of the power balance satisfied by the Hamiltonian functional.
 
-The strategy follows three steps, inspired by the Mixed Finite Element Method for steady-state problem with homogeneous boundary condition
-* write the weak form of the system;
-* integrate by parts a **partition** of the state (such that $u_\partial$ appears); and
-* project on finite element spaces.
+**See the website for more information and documentation: https://g-haine.github.io/scrimp/**
+
+# How to install
+The easiest way to install SCRIMP is to use a conda environment.
+
+1. Install <a href="https://docs.anaconda.com/free/anaconda/install/index.html"> Anaconda</a>
+2. Clone the git repository: ```git clone https://github.com/g-haine/scrimp```
+3. Enter the folder: ```cd scrimp```
+4. Create the conda environment:  ```conda env create --file /path/to/scrimp/scrimp.yml```
+5. Activate the environment:  ```conda activate scrimp```
+6. Add scrimp to the PATH: ```conda develop /path/to/scrimp/```
+7. Finish with pip: ```pip install -e .```
